@@ -1,0 +1,26 @@
+{
+  "name": "solana-arb-scanner",
+  "version": "1.0.0",
+  "description": "Real-time cross-DEX arbitrage scanner for Solana. Detects and confirms price gaps between liquidity pools using WebSocket subscriptions and Jupiter's Quote API.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "solana",
+    "arbitrage",
+    "defi",
+    "jupiter",
+    "dex",
+    "websocket"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.21.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
